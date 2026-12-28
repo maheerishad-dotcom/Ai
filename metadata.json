@@ -1,0 +1,7 @@
+{
+  "name": "Maheer AI Photo Enhancer",
+  "description": "Professional AI photo enhancement, HD/2K/4K upscaling, blur removal, and face enhancement for realistic portraits in urban environments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
